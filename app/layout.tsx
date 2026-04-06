@@ -11,6 +11,9 @@ export const metadata: Metadata = {
   title: "Irene Gil Martin | Embedded Systems Engineer",
   description:
     "Embedded systems engineer specialised in hardware, firmware, instrumentation and embedded system development.",
+    icons:{
+      icon: "/favicon.ico",
+    }
 };
 
 export default function RootLayout({

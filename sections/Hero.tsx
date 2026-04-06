@@ -29,7 +29,7 @@ export default function Hero() {
           </a>
 
           <a
-            href="/docs/20260502_CV_IreneGilMartin.pdf"
+            href="/docs/20260331_CV_IreneGilMartin.pdf"
             target="_blank"
             rel="noreferrer"
             className="rounded-2xl border border-white/15 px-6 py-3 text-sm font-medium text-white transition hover:border-[#e6c26a] hover:text-[#e6c26a]"
